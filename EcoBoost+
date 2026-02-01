@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Eco-Boost Smart</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f1f8f4;
+    margin: 0;
+    color: #1b2e1b;
+  }
+  header {
+    background: #2e7d32;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  .lang-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background: white;
+    color: #2e7d32;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  section {
+    background: white;
+    margin: 12px;
+    padding: 18px;
+    border-radius: 8px;
+  }
+  h2 {
+    color: #2e7d32;
+  }
+  ul {
+    line-height: 1.7;
+  }
+  footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+    color: #555;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 id="title">🌱 Eco-Boost Smart</h1>
+  <p id="subtitle">Natural Pesticide & Organic Fertilizer (2-in-1)</p>
+  <button class="lang-btn" onclick="toggleLanguage()">KINYARWANDA</button>
+</header>
+
+<section>
+  <h2 id="whatTitle">What is Eco-Boost?</h2>
+  <p id="whatText">
+    Eco-Boost is a natural liquid solution made from local plant and food waste.
+    It works as both a pesticide and an organic fertilizer.
+  </p>
+</section>
+
+<section>
+  <h2 id="whyTitle">Why Eco-Boost?</h2>
+  <ul id="whyList">
+    <li>Protects crops from pests</li>
+    <li>Improves soil fertility</li>
+    <li>Reduces chemical use</li>
+    <li>Recycles waste</li>
+    <li>Affordable for farmers</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="ingTitle">Ingredients Used</h2>
+  <ul id="ingList">
+    <li>Neem or papaya leaves</li>
+    <li>Chili peels</li>
+    <li>Garlic & onion skins</li>
+    <li>Banana peels</li>
+    <li>Vegetable scraps</li>
+    <li>Clean water</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="useTitle">How to Use Eco-Boost</h2>
+  <p id="dilution"><strong>Dilution:</strong> 1 cup Eco-Boost : 3 cups water</p>
+  <ul id="useList">
+    <li>Spray on leaves every 5–7 days (pesticide)</li>
+    <li>Pour near roots every 10–14 days (fertilizer)</li>
+    <li>Apply morning or evening</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="safeTitle">Safety & Storage</h2>
+  <ul id="safeList">
+    <li>Do not drink</li>
+    <li>Keep away from children</li>
+    <li>Shake before use</li>
+    <li>Use within 7–10 days</li>
+  </ul>
+</section>
+
+<section>
+  <h2 id="ictTitle">Smart ICT Feature</h2>
+  <p id="ictText">
+    This QR-linked software guides farmers on correct usage,
+    improves safety, and supports future digital farming tools.
+  </p>
+</section>
+
+<footer>
+  <p id="footerText">Eco-Boost | Student Innovation Project</p>
+</footer>
+
+<script>
+let lang = "en";
+
+function toggleLanguage() {
+  if (lang === "en") {
+    lang = "rw";
+
+    document.getElementById("subtitle").innerText =
+      "Umuti wica udukoko & ifumbire kama (2-mu-1)";
+    document.querySelector(".lang-btn").innerText = "ENGLISH";
+
+    document.getElementById("whatTitle").innerText = "Eco-Boost ni iki?";
+    document.getElementById("whatText").innerText =
+      "Eco-Boost ni umuti w’amazi ukorwa mu bisigazwa by’ibimera n’ibiribwa. Ukoreshwa mu kwica udukoko no gufumbira ubutaka.";
+
+    document.getElementById("whyTitle").innerText = "Impamvu Eco-Boost";
+    document.getElementById("whyList").innerHTML = `
+      <li>Irinda imyaka udukoko</li>
+      <li>Yongera uburumbuke bw’ubutaka</li>
+      <li>Igabanya imiti mibi</li>
+      <li>Yifashisha imyanda</li>
+      <li>Ihendutse ku bahinzi</li>`;
+
+    document.getElementById("ingTitle").innerText = "Ibikoresho bikoreshwa";
+    document.getElementById("ingList").innerHTML = `
+      <li>Amababi ya neem cyangwa ipapayi</li>
+      <li>Ibishishwa bya pili-pili</li>
+      <li>Ibishishwa bya tungurusumu n’ibitunguru</li>
+      <li>Ibishishwa by’igitoki</li>
+      <li>Ibisigazwa by’imboga</li>
+      <li>Amazi meza</li>`;
+
+    document.getElementById("useTitle").innerText = "Uko ikoreshwa";
+    document.getElementById("dilution").innerHTML =
+      "<strong>Kuvanga:</strong> Igikombe 1 cya Eco-Boost : ibikombe 3 by’amazi";
+    document.getElementById("useList").innerHTML = `
+      <li>Tera ku mababi buri minsi 5–7 (kwica udukoko)</li>
+      <li>Shyira hafi y’imizi buri minsi 10–14 (ifumbire)</li>
+      <li>Ikore mu gitondo cyangwa nimugoroba</li>`;
+
+    document.getElementById("safeTitle").innerText = "Umutekano n’ububiko";
+    document.getElementById("safeList").innerHTML = `
+      <li>Ntunywe</li>
+      <li>Irinde abana</li>
+      <li>Shyuhagira mbere yo gukoresha</li>
+      <li>Koresha mu minsi 7–10</li>`;
+
+    document.getElementById("ictTitle").innerText = "Ikoranabuhanga (ICT)";
+    document.getElementById("ictText").innerText =
+      "Iyi porogaramu ifasha abahinzi gukoresha Eco-Boost neza no gutegura ikoranabuhanga ry’ejo hazaza.";
+
+    document.getElementById("footerText").innerText =
+      "Eco-Boost | Umushinga w’abanyeshuri";
+  } else {
+    location.reload();
+  }
+}
+</script>
+
+</body>
+</html>
